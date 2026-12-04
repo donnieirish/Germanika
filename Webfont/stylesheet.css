@@ -1,9 +1,0 @@
-@font-face {
-    font-family: 'Germanika';
-    src: url('Germanika-Regular.woff2') format('woff2'),
-        url('Germanika-Regular.woff') format('woff');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-}
-
